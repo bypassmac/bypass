@@ -1,0 +1,40 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source
+      options: [Capture card, PlayStation Remote Play, Xbox Remote Play]
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: "MacBook Pro M4 Pro, macOS 26.2"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Capture card / console
+      placeholder: "AVerMedia Live Gamer Ultra 2.1, PS5 Pro"
+  - type: input
+    id: version
+    attributes:
+      label: Bypass version
+      placeholder: "1.1"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshot or extra details
+      description: A screenshot with the stats overlay on (press I) helps a lot.

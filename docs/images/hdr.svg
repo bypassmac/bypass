@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="HDR: 8-bit SDR banding versus smooth 10-bit HDR">
+<title>HDR · 8-bit vs 10-bit</title>
+<style>
+.m{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.08em;fill:rgba(255,255,255,.42)}
+.mb{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.08em;fill:#F2F2F2}
+.g{font-family:-apple-system,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;fill:#F2F2F2}
+.sg{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;fill:#F2F2F2}
+.k{fill:#000}
+.a{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+#sel{animation-name:sl}
+@keyframes sl{0%,20%{transform:translateX(0)}30%,70%{transform:translateX(110px)}80%,100%{transform:translateX(0)}}
+.on8{animation-name:o8} .on10{animation-name:o10} .wh8{animation-name:o10} .wh10{animation-name:o8}
+@keyframes o8{0%,23%{opacity:1}27%,73%{opacity:0}77%,100%{opacity:1}}
+@keyframes o10{0%,23%{opacity:0}27%,73%{opacity:1}77%,100%{opacity:0}}
+.hdr{animation-name:hd} .sdr{animation-name:sd}
+@keyframes hd{0%,20%{opacity:0}30%,70%{opacity:1}80%,100%{opacity:0}}
+@keyframes sd{0%,20%{opacity:1}30%,70%{opacity:0}80%,100%{opacity:1}}
+#sun{animation-name:sn}
+@keyframes sn{0%,24%{opacity:0;transform:scale(.7)}40%,66%{opacity:1;transform:scale(1)}76%,100%{opacity:0;transform:scale(.7)}}
+#sun{transform-origin:1112px 326px}
+.st{animation-timing-function:linear}
+.sS{animation-name:sS} .x1{animation-name:x1} .x2{animation-name:x2} .sH{animation-name:sH} .y1{animation-name:y1} .y2{animation-name:y2}
+@keyframes sS{0%,19.9%{opacity:1}20%,75.9%{opacity:0}76%,100%{opacity:1}}
+@keyframes x1{0%,19.9%{opacity:0}20%,22.9%{opacity:1}23%,100%{opacity:0}}
+@keyframes x2{0%,22.9%{opacity:0}23%,25.9%{opacity:1}26%,100%{opacity:0}}
+@keyframes sH{0%,25.9%{opacity:0}26%,69.9%{opacity:1}70%,100%{opacity:0}}
+@keyframes y1{0%,69.9%{opacity:0}70%,72.9%{opacity:1}73%,100%{opacity:0}}
+@keyframes y2{0%,72.9%{opacity:0}73%,75.9%{opacity:1}76%,100%{opacity:0}}
+#live{animation:lv 1.6s steps(1,end) infinite}
+@keyframes lv{0%{opacity:1}50%{opacity:.35}}
+#scan{animation-name:sc;animation-timing-function:linear}
+@keyframes sc{0%{transform:translateX(0);opacity:0}6%{opacity:1}94%{opacity:1}100%{transform:translateX(1040px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.a,.st,#live,#scan{animation-play-state:paused!important;animation-delay:-3.6s!important}}
+</style>
+<defs><linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#080510"/><stop offset="0.22" stop-color="#2e0e2c"/><stop offset="0.45" stop-color="#7e2228"/><stop offset="0.65" stop-color="#de622a"/><stop offset="0.82" stop-color="#ffb65c"/><stop offset="0.94" stop-color="#ffecc8"/><stop offset="1" stop-color="#fffcf4"/></linearGradient>
+<radialGradient id="s"><stop offset="0" stop-color="#fffdf6" stop-opacity=".95"/><stop offset=".35" stop-color="#fff3d6" stop-opacity=".45"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="120" y="226" width="1040" height="200"/></clipPath></defs>
+<rect width="1280" height="640" fill="#000"/>
+<g stroke="rgba(255,255,255,.08)" stroke-width="1" fill="none"><path d="M80 0V640"/><path d="M400 0V640"/><path d="M880 0V640"/><path d="M1200 0V640"/><path d="M0 72H1280"/><path d="M0 568H1280"/></g>
+<path d="M1246 96h2v2h-2zM1254 160h2v2h-2zM1210 88h2v2h-2zM1218 124h2v2h-2zM1210 196h2v2h-2zM1230 84h2v2h-2zM1214 132h2v2h-2zM1258 88h2v2h-2zM1234 88h2v2h-2zM1258 84h2v2h-2zM1218 108h2v2h-2zM1210 152h2v2h-2zM1254 84h2v2h-2zM1234 84h2v2h-2zM1222 116h2v2h-2zM1258 96h2v2h-2zM1218 152h2v2h-2zM1242 148h2v2h-2zM1226 92h2v2h-2zM1230 124h2v2h-2zM1218 148h2v2h-2zM1214 152h2v2h-2zM1210 156h2v2h-2zM1230 140h2v2h-2zM1258 176h2v2h-2zM1246 136h2v2h-2zM1262 124h2v2h-2zM1242 108h2v2h-2zM1226 168h2v2h-2zM1234 88h2v2h-2zM1242 144h2v2h-2zM1266 192h2v2h-2zM1246 172h2v2h-2zM1262 116h2v2h-2zM1214 92h2v2h-2zM1258 100h2v2h-2zM1246 96h2v2h-2zM1266 132h2v2h-2zM1210 164h2v2h-2zM1214 176h2v2h-2zM1246 120h2v2h-2zM1250 156h2v2h-2zM1266 152h2v2h-2zM1262 88h2v2h-2zM1214 112h2v2h-2zM1266 168h2v2h-2zM1214 84h2v2h-2zM1242 160h2v2h-2zM1262 116h2v2h-2zM1254 192h2v2h-2zM1250 80h2v2h-2zM1262 124h2v2h-2zM1226 156h2v2h-2zM1218 140h2v2h-2zM1210 104h2v2h-2zM1242 96h2v2h-2zM1234 128h2v2h-2zM1254 196h2v2h-2zM1266 88h2v2h-2zM1226 136h2v2h-2zM1254 148h2v2h-2zM1238 192h2v2h-2zM1222 184h2v2h-2zM1258 188h2v2h-2zM1238 168h2v2h-2zM1258 124h2v2h-2zM1254 108h2v2h-2zM1222 88h2v2h-2zM1226 96h2v2h-2zM1234 164h2v2h-2z" fill="#fff" fill-opacity="0.22"/><path d="M1226 96h2v2h-2zM1242 148h2v2h-2zM1250 104h2v2h-2zM1230 112h2v2h-2zM1214 104h2v2h-2zM1238 128h2v2h-2zM1234 132h2v2h-2zM1250 116h2v2h-2zM1222 140h2v2h-2zM1246 132h2v2h-2zM1214 124h2v2h-2zM1246 120h2v2h-2zM1238 120h2v2h-2zM1238 100h2v2h-2zM1242 136h2v2h-2zM1238 96h2v2h-2zM1226 100h2v2h-2zM1226 124h2v2h-2zM1222 100h2v2h-2zM1234 132h2v2h-2zM1214 100h2v2h-2zM1214 132h2v2h-2zM1222 128h2v2h-2zM1218 116h2v2h-2zM1250 96h2v2h-2zM1218 148h2v2h-2zM1226 132h2v2h-2zM1238 104h2v2h-2zM1230 116h2v2h-2zM1250 116h2v2h-2zM1242 100h2v2h-2zM1218 148h2v2h-2zM1242 124h2v2h-2zM1242 124h2v2h-2zM1230 100h2v2h-2zM1222 100h2v2h-2zM1234 140h2v2h-2zM1230 124h2v2h-2zM1222 128h2v2h-2zM1214 108h2v2h-2zM1246 116h2v2h-2zM1222 140h2v2h-2zM1246 152h2v2h-2zM1214 144h2v2h-2zM1246 112h2v2h-2zM1218 140h2v2h-2zM1230 128h2v2h-2zM1234 152h2v2h-2zM1222 116h2v2h-2zM1226 128h2v2h-2z" fill="#fff" fill-opacity="0.32"/><path d="M40 40h2v2h-2zM28 48h2v2h-2zM20 44h2v2h-2zM56 20h2v2h-2zM56 20h2v2h-2zM60 32h2v2h-2zM52 20h2v2h-2zM20 40h2v2h-2zM36 28h2v2h-2zM52 8h2v2h-2zM8 24h2v2h-2zM36 24h2v2h-2zM20 52h2v2h-2zM44 28h2v2h-2zM36 52h2v2h-2zM28 28h2v2h-2zM12 20h2v2h-2zM12 20h2v2h-2zM36 20h2v2h-2zM28 20h2v2h-2zM36 44h2v2h-2zM64 44h2v2h-2zM60 8h2v2h-2zM36 48h2v2h-2zM28 48h2v2h-2zM12 48h2v2h-2zM12 32h2v2h-2zM56 52h2v2h-2zM56 20h2v2h-2zM36 16h2v2h-2zM32 48h2v2h-2zM28 12h2v2h-2zM56 52h2v2h-2zM32 36h2v2h-2zM32 52h2v2h-2zM12 52h2v2h-2zM16 16h2v2h-2zM16 8h2v2h-2zM16 44h2v2h-2zM64 36h2v2h-2z" fill="#fff" fill-opacity="0.2"/><path d="M1046 536h2v2h-2zM1130 540h2v2h-2zM1098 508h2v2h-2zM1042 500h2v2h-2zM1010 548h2v2h-2zM1034 532h2v2h-2zM1042 524h2v2h-2zM1058 552h2v2h-2zM1062 500h2v2h-2zM1074 512h2v2h-2zM1082 532h2v2h-2zM1070 548h2v2h-2zM1090 516h2v2h-2zM1146 524h2v2h-2zM1042 500h2v2h-2zM1098 528h2v2h-2zM1142 524h2v2h-2zM1138 508h2v2h-2zM1146 508h2v2h-2zM1142 532h2v2h-2zM1014 552h2v2h-2zM1122 548h2v2h-2zM1054 536h2v2h-2zM1010 548h2v2h-2zM1046 508h2v2h-2zM1046 528h2v2h-2zM1038 532h2v2h-2zM1022 520h2v2h-2zM1142 532h2v2h-2zM1130 548h2v2h-2zM1034 532h2v2h-2zM1022 512h2v2h-2zM1058 516h2v2h-2zM1018 548h2v2h-2zM1034 532h2v2h-2zM1122 532h2v2h-2zM1014 548h2v2h-2zM1026 528h2v2h-2zM1090 536h2v2h-2zM1138 536h2v2h-2zM1138 512h2v2h-2zM1078 528h2v2h-2zM1138 532h2v2h-2zM1130 532h2v2h-2zM1070 544h2v2h-2zM1142 516h2v2h-2zM1058 552h2v2h-2zM1122 508h2v2h-2zM1114 504h2v2h-2zM1110 528h2v2h-2zM1090 504h2v2h-2zM1070 524h2v2h-2zM1026 512h2v2h-2zM1086 548h2v2h-2zM1038 548h2v2h-2zM1046 544h2v2h-2zM1102 508h2v2h-2zM1074 508h2v2h-2zM1126 512h2v2h-2zM1034 524h2v2h-2z" fill="#fff" fill-opacity="0.14"/>
+<g stroke="rgba(255,255,255,.2)" stroke-width="1"><path d="M75.5 72h9M80 67.5v9"/><path d="M75.5 568h9M80 563.5v9"/><path d="M395.5 72h9M400 67.5v9"/><path d="M395.5 568h9M400 563.5v9"/><path d="M875.5 72h9M880 67.5v9"/><path d="M875.5 568h9M880 563.5v9"/><path d="M1195.5 72h9M1200 67.5v9"/><path d="M1195.5 568h9M1200 563.5v9"/></g>
+<text class="m" x="104" y="44">PICTURE</text>
+<text class="m" x="1176" y="44" text-anchor="end">FIG. 03 — HDR</text>
+<rect x="80.5" y="72.5" width="1119" height="495" fill="#0E0E0E" stroke="rgba(255,255,255,.14)"/>
+<text class="m" x="120" y="114">02</text>
+<text class="g" x="118" y="162" font-size="44">High dynamic range</text>
+<text class="m" x="120" y="196">P010 · PQ · BT.2020</text>
+<rect x="940.5" y="120.5" width="219" height="43" fill="none" stroke="rgba(255,255,255,.14)"/>
+<path d="M1050.5 121v42" stroke="rgba(255,255,255,.14)"/>
+<rect id="sel" class="a" x="941" y="121" width="109" height="42" fill="rgba(255,255,255,.62)"/>
+<text class="sg wh8 a" x="995" y="147" text-anchor="middle">8-bit</text>
+<text class="sg wh10 a" x="1105" y="147" text-anchor="middle">10-bit</text>
+<text class="sg k on8 a" x="995" y="147" text-anchor="middle">8-bit</text>
+<text class="sg k on10 a" x="1105" y="147" text-anchor="middle">10-bit</text>
+<g clip-path="url(#c)">
+<g class="sdr a"><rect x="120.0" y="226" width="80.6" height="200" fill="#0e0614"/><rect x="200.0" y="226" width="80.6" height="200" fill="#18091b"/><rect x="280.0" y="226" width="80.6" height="200" fill="#210b22"/><rect x="360.0" y="226" width="80.6" height="200" fill="#2d0e27"/><rect x="440.0" y="226" width="80.6" height="200" fill="#411326"/><rect x="520.0" y="226" width="80.6" height="200" fill="#541825"/><rect x="600.0" y="226" width="80.6" height="200" fill="#681d24"/><rect x="680.0" y="226" width="80.6" height="200" fill="#802b24"/><rect x="760.0" y="226" width="80.6" height="200" fill="#993c25"/><rect x="840.0" y="226" width="80.6" height="200" fill="#b34d26"/><rect x="920.0" y="226" width="80.6" height="200" fill="#c46530"/><rect x="1000.0" y="226" width="80.6" height="200" fill="#d1813e"/><rect x="1080.0" y="226" width="80.6" height="200" fill="#de9b50"/></g>
+<g class="hdr a"><rect x="120" y="226" width="1040" height="200" fill="url(#h)"/></g>
+<circle id="sun" class="a" cx="1112" cy="326" r="120" fill="url(#s)"/>
+<rect id="scan" class="a" x="120" y="226" width="1" height="200" fill="rgba(255,255,255,.5)"/>
+</g>
+<rect x="119.5" y="225.5" width="1041" height="201" fill="none" stroke="rgba(255,255,255,.14)"/>
+<g stroke="rgba(255,255,255,.2)"><path d="M120.0 434v6"/><path d="M200.0 434v6"/><path d="M280.0 434v6"/><path d="M360.0 434v6"/><path d="M440.0 434v6"/><path d="M520.0 434v6"/><path d="M600.0 434v6"/><path d="M680.0 434v6"/><path d="M760.0 434v6"/><path d="M840.0 434v6"/><path d="M920.0 434v6"/><path d="M1000.0 434v6"/><path d="M1080.0 434v6"/><path d="M1160.0 434v6"/></g>
+<text class="m" x="120" y="460">0 NITS</text>
+<g class="sdr a"><text class="m" x="1160" y="460" text-anchor="end">PEAK 203 NITS</text><text class="m" x="640.0" y="460" text-anchor="middle">256 STEPS</text></g>
+<g class="hdr a"><text class="m" x="1160" y="460" text-anchor="end">PEAK 1000 NITS</text><text class="m" x="640.0" y="460" text-anchor="middle">1024 STEPS</text></g>
+<text class="g sdr a" x="118" y="514" font-size="30">SDR · 8-bit</text>
+<text class="g hdr a" x="118" y="514" font-size="30">HDR · 10-bit</text>
+<rect id="live" x="944" y="503" width="7" height="7" fill="#89F52A"/>
+<g class="mb">
+<text class="sS a st" x="962" y="511">GAME IN SDR – 8-BIT</text>
+<text class="x1 a st" x="962" y="511">GA#E 1N /DR – 8-B!T</text>
+<text class="x2 a st" x="962" y="511">GAME IN H#R – 1%-BIT</text>
+<text class="sH a st" x="962" y="511">GAME IN HDR – 10-BIT</text>
+<text class="y1 a st" x="962" y="511">G#ME !N S/R – 1#-BIT</text>
+<text class="y2 a st" x="962" y="511">GAME IN SD# – 8-B1T</text>
+</g>
+<text class="m" x="104" y="608">HDR PASSTHROUGH</text>
+<text class="m" x="1176" y="608" text-anchor="end">PICTURE / 02 HDR</text>
+</svg>

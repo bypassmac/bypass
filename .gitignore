@@ -1,0 +1,45 @@
+# Allowlist: nothing is published unless it is listed below.
+# (This folder also holds local builds, backups, test captures and tools that stay private.)
+/*
+
+# Repo files
+!/.gitignore
+!/.gitmodules
+!/.github/
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/THIRD_PARTY_NOTICES.md
+!/SECURITY.md
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+!/licenses/
+!/docs/
+!/scripts/
+
+# App source
+!/*.swift
+!/*.h
+!/build.sh
+!/sprites3d.py
+!/grafik/
+
+# Icon only (no logo drafts)
+!/logo/
+/logo/*
+!/logo/Bypass.icns
+!/logo/Bypass-1024.png
+
+# Remote Play: our C shim + chiaki-ng as a submodule (built by scripts/bootstrap.sh)
+!/fernspiel/
+/fernspiel/*
+!/fernspiel/pr_shim.c
+!/fernspiel/pr_shim.h
+!/fernspiel/chiaki-ng
+
+# Never
+.DS_Store
+*.log
+*.app
+*.zip
+*.dylib

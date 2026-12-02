@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Frame generation: game at 30 fps, Bypass at 60 fps with generated in-between frames">
+<style>
+.m{font-family:"SF Mono", ui-monospace, Menlo, monospace;font-size:11px;letter-spacing:.08em;fill:rgba(255,255,255,.42)}
+.s{font-family:-apple-system, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;font-weight:300;fill:#F2F2F2}
+.ph30{animation:p30 4s steps(4,end) infinite}
+.ph60{animation:p60 4s steps(8,end) infinite}
+@keyframes p30{from{transform:translateX(0)}to{transform:translateX(640px)}}
+@keyframes p60{from{transform:translateX(0)}to{transform:translateX(640px)}}
+.b30{animation:b30 4s steps(4,end) infinite}
+.b60{animation:b60 4s steps(8,end) infinite}
+@keyframes b30{from{transform:translateX(0)}to{transform:translateX(192px)}}
+@keyframes b60{from{transform:translateX(0)}to{transform:translateX(192px)}}
+.g{transform-box:fill-box;transform-origin:center;animation:g 4s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes g{0%{opacity:0;transform:scale(.9)}9%{opacity:1;transform:scale(1)}90%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+.live{animation:lv 2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes lv{0%,100%{opacity:1}50%{opacity:.25}}
+.d0{animation:d0 4s step-end infinite}.d1{animation:d1 4s step-end infinite}.d2{animation:d2 4s step-end infinite}.d3{animation:d3 4s step-end infinite}
+@keyframes d0{0%{opacity:1}3%{opacity:0}}
+@keyframes d1{0%{opacity:0}3%{opacity:1}6%{opacity:0}}
+@keyframes d2{0%{opacity:0}6%{opacity:1}9%{opacity:0}}
+@keyframes d3{0%{opacity:0}9%{opacity:1}}
+.tr{animation:tr 4s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes tr{0%{opacity:0}10%,90%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d0,.d1,.d2{opacity:0}}
+</style>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.2" height="6" fill="rgba(255,255,255,.16)"/></pattern></defs>
+<rect width="1280" height="640" fill="#000"/>
+<path d="M160 0V640M320 0V640M480 0V640M640 0V640M800 0V640M960 0V640M1120 0V640M0 160H1280M0 320H1280M0 480H1280" stroke="rgba(255,255,255,.08)" stroke-width="1" shape-rendering="crispEdges"/>
+<path d="M155.5 160h9M160 155.5v9M155.5 320h9M160 315.5v9M155.5 480h9M160 475.5v9M315.5 160h9M320 155.5v9M315.5 320h9M320 315.5v9M315.5 480h9M320 475.5v9M475.5 160h9M480 155.5v9M475.5 320h9M480 315.5v9M475.5 480h9M480 475.5v9M635.5 160h9M640 155.5v9M635.5 320h9M640 315.5v9M635.5 480h9M640 475.5v9M795.5 160h9M800 155.5v9M795.5 320h9M800 315.5v9M795.5 480h9M800 475.5v9M955.5 160h9M960 155.5v9M955.5 320h9M960 315.5v9M955.5 480h9M960 475.5v9M1115.5 160h9M1120 155.5v9M1115.5 320h9M1120 315.5v9M1115.5 480h9M1120 475.5v9" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
+<path d="M0 572h2v2h-2zM0 604h2v2h-2zM1140 0h2v2h-2zM1140 4h2v2h-2zM1152 28h2v2h-2zM1156 40h2v2h-2zM1160 16h2v2h-2zM1160 28h2v2h-2zM1160 8h2v2h-2zM1164 44h2v2h-2zM1168 32h2v2h-2zM1176 0h2v2h-2zM1176 4h2v2h-2zM1176 8h2v2h-2zM1180 16h2v2h-2zM1180 32h2v2h-2zM1184 48h2v2h-2zM1184 4h2v2h-2zM1188 0h2v2h-2zM1192 36h2v2h-2zM1196 8h2v2h-2zM12 564h2v2h-2zM12 600h2v2h-2zM12 616h2v2h-2zM1200 24h2v2h-2zM1200 32h2v2h-2zM1200 4h2v2h-2zM1204 0h2v2h-2zM1204 4h2v2h-2zM1208 40h2v2h-2zM1212 36h2v2h-2zM1216 20h2v2h-2zM1220 0h2v2h-2zM1220 12h2v2h-2zM1220 16h2v2h-2zM1220 20h2v2h-2zM1220 24h2v2h-2zM1224 0h2v2h-2zM1224 12h2v2h-2zM1224 24h2v2h-2zM1228 0h2v2h-2zM1228 16h2v2h-2zM1228 36h2v2h-2zM1228 8h2v2h-2zM1232 32h2v2h-2zM1240 24h2v2h-2zM1244 12h2v2h-2zM1244 16h2v2h-2zM1244 20h2v2h-2zM1256 20h2v2h-2zM1256 24h2v2h-2zM1256 4h2v2h-2zM1264 24h2v2h-2zM24 576h2v2h-2zM24 588h2v2h-2zM24 596h2v2h-2zM28 580h2v2h-2zM28 612h2v2h-2zM28 616h2v2h-2zM32 580h2v2h-2zM32 600h2v2h-2zM32 620h2v2h-2zM36 588h2v2h-2zM36 592h2v2h-2zM36 608h2v2h-2zM4 584h2v2h-2zM4 624h2v2h-2zM40 604h2v2h-2zM44 580h2v2h-2zM44 616h2v2h-2zM48 592h2v2h-2zM48 624h2v2h-2zM52 588h2v2h-2zM536 12h2v2h-2zM536 28h2v2h-2zM540 16h2v2h-2zM540 8h2v2h-2zM552 12h2v2h-2zM556 16h2v2h-2zM56 596h2v2h-2zM56 612h2v2h-2zM564 28h2v2h-2zM568 48h2v2h-2zM572 24h2v2h-2zM572 28h2v2h-2zM576 20h2v2h-2zM576 28h2v2h-2zM576 36h2v2h-2zM588 28h2v2h-2zM60 624h2v2h-2zM600 0h2v2h-2zM600 16h2v2h-2zM616 32h2v2h-2zM64 612h2v2h-2zM68 580h2v2h-2zM68 584h2v2h-2zM68 592h2v2h-2zM68 596h2v2h-2zM68 624h2v2h-2zM8 612h2v2h-2zM8 616h2v2h-2zM80 600h2v2h-2zM808 608h2v2h-2zM832 612h2v2h-2zM848 620h2v2h-2zM856 624h2v2h-2zM864 616h2v2h-2zM868 612h2v2h-2zM868 624h2v2h-2zM868 628h2v2h-2zM872 616h2v2h-2zM872 620h2v2h-2zM876 620h2v2h-2zM876 632h2v2h-2zM880 624h2v2h-2zM880 628h2v2h-2zM884 608h2v2h-2zM884 636h2v2h-2zM888 620h2v2h-2zM892 616h2v2h-2zM896 592h2v2h-2zM896 624h2v2h-2zM900 612h2v2h-2zM900 620h2v2h-2zM904 596h2v2h-2zM904 612h2v2h-2zM908 576h2v2h-2zM908 592h2v2h-2zM908 628h2v2h-2zM924 576h2v2h-2zM932 620h2v2h-2zM940 620h2v2h-2zM948 600h2v2h-2z" fill="rgba(255,255,255,.2)"/>
+<text class="m" x="64" y="60">FIG. 05 — FRAME GENERATION</text>
+<text class="s" x="62" y="128" font-size="46">Frame generation</text>
+<text class="m" x="1216" y="60" text-anchor="end">FRAMES / SEC</text>
+<text class="s" x="1104" y="128" font-size="52" text-anchor="end" fill="#8A8A8A" style="fill:#8A8A8A">30</text>
+<text class="m" x="1128" y="120" text-anchor="middle" style="font-size:16px;fill:rgba(255,255,255,.42)">→</text>
+<text class="s d0" x="1216" y="128" font-size="52" text-anchor="end">00</text>
+<text class="s d1" x="1216" y="128" font-size="52" text-anchor="end">17</text>
+<text class="s d2" x="1216" y="128" font-size="52" text-anchor="end">42</text>
+<text class="s d3" x="1216" y="128" font-size="52" text-anchor="end">60</text>
+<rect x="48.5" y="183.5" width="1183" height="152" fill="#0E0E0E" stroke="rgba(255,255,255,.14)"/>
+<text class="m" x="64" y="206">GAME · 30 FPS</text>
+<text class="s" x="62" y="280" font-size="56">30</text>
+<text class="m" x="128" y="280" style="fill:#8A8A8A">fps</text>
+<text class="m" x="64" y="312">4 REAL</text>
+<rect x="328.5" y="224.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M338 274H382" stroke="rgba(255,255,255,.1)"/>
+<rect x="338.0" y="256.0" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="328" y="308" style="font-size:10px">01</text>
+<rect x="408.5" y="224.5" width="63" height="63" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/>
+<path d="M436 256h8" stroke="rgba(255,255,255,.2)"/>
+<rect x="488.5" y="224.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M498 274H542" stroke="rgba(255,255,255,.1)"/>
+<rect x="508.9" y="241.9" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="488" y="308" style="font-size:10px">02</text>
+<rect x="568.5" y="224.5" width="63" height="63" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/>
+<path d="M596 256h8" stroke="rgba(255,255,255,.2)"/>
+<rect x="648.5" y="224.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M658 274H702" stroke="rgba(255,255,255,.1)"/>
+<rect x="679.7" y="238.5" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="648" y="308" style="font-size:10px">03</text>
+<rect x="728.5" y="224.5" width="63" height="63" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/>
+<path d="M756 256h8" stroke="rgba(255,255,255,.2)"/>
+<rect x="808.5" y="224.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M818 274H862" stroke="rgba(255,255,255,.1)"/>
+<rect x="850.6" y="248.2" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="808" y="308" style="font-size:10px">04</text>
+<rect x="888.5" y="224.5" width="63" height="63" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="2 4"/>
+<path d="M916 256h8" stroke="rgba(255,255,255,.2)"/>
+<g class="ph30"><rect x="324.5" y="220.5" width="71" height="71" fill="none" stroke="#F2F2F2"/><rect x="324" y="296" width="72" height="16" fill="rgba(255,255,255,.62)"/><text class="m" x="328" y="308" style="font-size:10px;fill:#000">NOW</text></g>
+<rect x="992.5" y="200.5" width="223" height="111" fill="#060606" stroke="rgba(255,255,255,.14)"/>
+<text class="m" x="1004" y="222" style="font-size:10px">OUTPUT</text>
+<path d="M1004 276H1204" stroke="rgba(255,255,255,.1)"/>
+<path d="M1010.0 284v5M1058.0 284v5M1106.0 284v5M1154.0 284v5" stroke="rgba(255,255,255,.3)"/>
+<rect class="b30" x="1004" y="270" width="12" height="12" fill="#F2F2F2"/>
+<text class="m" x="1204" y="222" text-anchor="end" style="font-size:10px">4 STEPS</text>
+<rect x="48.5" y="375.5" width="1183" height="152" fill="#0E0E0E" stroke="rgba(255,255,255,.14)"/>
+<text class="m" x="64" y="398">BYPASS · 60 FPS</text>
+<rect class="live" x="190" y="389" width="7" height="7" fill="#89F52A"/>
+<text class="s" x="62" y="472" font-size="56">60</text>
+<text class="m" x="128" y="472" style="fill:#8A8A8A">fps</text>
+<text class="m" x="64" y="504">4 REAL + 4 GEN</text>
+<rect x="328.5" y="416.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M338 466H382" stroke="rgba(255,255,255,.1)"/>
+<rect x="338.0" y="448.0" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="328" y="500" style="font-size:10px">01</text>
+<g class="g" style="animation-delay:0.25s">
+<rect x="408.5" y="416.5" width="63" height="63" fill="url(#h)" stroke="rgba(255,255,255,.42)" stroke-dasharray="3 3"/>
+<rect x="423.9" y="440.7" width="7" height="7" fill="#000" stroke="#F2F2F2"/>
+<text class="m" x="412" y="474" style="font-size:9px;fill:rgba(255,255,255,.62)">GEN</text>
+</g>
+<text class="m" x="408" y="500" style="font-size:10px">02</text>
+<rect x="488.5" y="416.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M498 466H542" stroke="rgba(255,255,255,.1)"/>
+<rect x="508.9" y="433.9" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="488" y="500" style="font-size:10px">03</text>
+<g class="g" style="animation-delay:1.25s">
+<rect x="568.5" y="416.5" width="63" height="63" fill="url(#h)" stroke="rgba(255,255,255,.42)" stroke-dasharray="3 3"/>
+<rect x="594.8" y="431.0" width="7" height="7" fill="#000" stroke="#F2F2F2"/>
+<text class="m" x="572" y="474" style="font-size:9px;fill:rgba(255,255,255,.62)">GEN</text>
+</g>
+<text class="m" x="568" y="500" style="font-size:10px">04</text>
+<rect x="648.5" y="416.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M658 466H702" stroke="rgba(255,255,255,.1)"/>
+<rect x="679.7" y="430.5" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="648" y="500" style="font-size:10px">05</text>
+<g class="g" style="animation-delay:2.25s">
+<rect x="728.5" y="416.5" width="63" height="63" fill="url(#h)" stroke="rgba(255,255,255,.42)" stroke-dasharray="3 3"/>
+<rect x="765.6" y="434.4" width="7" height="7" fill="#000" stroke="#F2F2F2"/>
+<text class="m" x="732" y="474" style="font-size:9px;fill:rgba(255,255,255,.62)">GEN</text>
+</g>
+<text class="m" x="728" y="500" style="font-size:10px">06</text>
+<rect x="808.5" y="416.5" width="63" height="63" fill="#141414" stroke="rgba(255,255,255,.22)"/>
+<path d="M818 466H862" stroke="rgba(255,255,255,.1)"/>
+<rect x="850.6" y="440.2" width="8" height="8" fill="#F2F2F2"/>
+<text class="m" x="808" y="500" style="font-size:10px">07</text>
+<g class="g" style="animation-delay:3.25s">
+<rect x="888.5" y="416.5" width="63" height="63" fill="url(#h)" stroke="rgba(255,255,255,.42)" stroke-dasharray="3 3"/>
+<rect x="936.5" y="448.5" width="7" height="7" fill="#000" stroke="#F2F2F2"/>
+<text class="m" x="892" y="474" style="font-size:9px;fill:rgba(255,255,255,.62)">GEN</text>
+</g>
+<text class="m" x="888" y="500" style="font-size:10px">08</text>
+<g class="ph60"><rect x="324.5" y="412.5" width="71" height="71" fill="none" stroke="#F2F2F2"/><rect x="324" y="488" width="72" height="16" fill="rgba(255,255,255,.62)"/><text class="m" x="328" y="500" style="font-size:10px;fill:#000">NOW</text></g>
+<rect x="992.5" y="392.5" width="223" height="111" fill="#060606" stroke="rgba(255,255,255,.14)"/>
+<text class="m" x="1004" y="414" style="font-size:10px">OUTPUT</text>
+<path d="M1004 468H1204" stroke="rgba(255,255,255,.1)"/>
+<path d="M1010.0 476v5M1034.0 476v5M1058.0 476v5M1082.0 476v5M1106.0 476v5M1130.0 476v5M1154.0 476v5M1178.0 476v5" stroke="rgba(255,255,255,.3)"/>
+<rect class="b60" x="1004" y="462" width="12" height="12" fill="#F2F2F2"/>
+<text class="m" x="1204" y="414" text-anchor="end" style="font-size:10px">8 STEPS</text>
+<rect x="64.5" y="578.5" width="11" height="11" fill="#141414" stroke="rgba(255,255,255,.42)"/>
+<text class="m" x="86" y="588">REAL</text>
+<rect x="150.5" y="578.5" width="11" height="11" fill="url(#h)" stroke="rgba(255,255,255,.42)" stroke-dasharray="2 2"/>
+<text class="m" x="172" y="588">GENERATED</text>
+<text class="m" x="1216" y="588" text-anchor="end" style="fill:#8A8A8A">Smoother motion · same input</text>
+</svg>

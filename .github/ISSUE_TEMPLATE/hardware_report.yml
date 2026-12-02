@@ -1,0 +1,36 @@
+name: Hardware report
+description: Tell us how Bypass runs with your capture card
+labels: [hardware]
+body:
+  - type: input
+    id: card
+    attributes:
+      label: Capture card (maker and model)
+      placeholder: "Elgato 4K X"
+    validations:
+      required: true
+  - type: dropdown
+    id: path
+    attributes:
+      label: Path
+      options: [Direct, macOS, Both]
+    validations:
+      required: true
+  - type: input
+    id: modes
+    attributes:
+      label: What works
+      placeholder: "4K60 HDR, 1080p120, sound"
+    validations:
+      required: true
+  - type: input
+    id: problems
+    attributes:
+      label: What doesn't work
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: "Mac mini M4, macOS 26.1"
+    validations:
+      required: true
